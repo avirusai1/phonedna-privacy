@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Phone DNA</title>
+  <meta name="description" content="Privacy Policy for the Phone DNA Android app." />
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #1a222c;
+      --text: #e8eef4;
+      --muted: #9aabbc;
+      --accent: #3dba9c;
+      --line: #2a3542;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+    .brand {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 0 0 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+    p {
+      margin: 0;
+      color: #d5dee8;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">Phone DNA</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 20 August 2026 · Package: com.phonedna.app</p>
+
+    <section>
+      <h2>In short</h2>
+      <p>Phone DNA measures your phone on your phone. Scans, battery readings, storage listings, speed tests and history are stored locally in an app database and are never uploaded. There is no account, no login and no server that receives your data. The one exception is advertising: the app shows ads through Google AdMob, and the Google Mobile Ads SDK collects data as described below.</p>
+    </section>
+
+    <section>
+      <h2>Device information</h2>
+      <p>The app reads publicly available details about your device — manufacturer, model, Android version, CPU architecture, core count, screen resolution and refresh rate, sensor list, total and available memory, and total and free storage. These are read through standard Android APIs, used to compute your score and shown to you on the Device information screen. They stay on the device.</p>
+    </section>
+
+    <section>
+      <h2>Battery telemetry</h2>
+      <p>Battery level, temperature, voltage, current, charge counter, charging state and cycle count are read from Android and, where the device exposes them, from the kernel's public power supply files. Readings are saved locally so the app can draw charge curves and estimate capacity. Readings older than 45 days are deleted automatically. If you start a Precision Battery Test, a foreground service samples these same values while your phone charges so the measurement is not interrupted; the notification it shows is required by Android.</p>
+    </section>
+
+    <section>
+      <h2>Network information</h2>
+      <p>The app reads your connection type (Wi-Fi, mobile, Ethernet), whether it is metered or validated, whether a VPN is active, and the link speed the system reports. Live traffic figures come from Android's own device-wide traffic counters. Speed tests download and upload a small amount of random data to Cloudflare's public measurement endpoint to time your connection; that request contains no personal information beyond what any web request reveals, such as your IP address, which Cloudflare processes under its own policy. The app does not read your browsing history, does not inspect traffic contents, and never asks for VPN permission.</p>
+    </section>
+
+    <section>
+      <h2>Storage scanning</h2>
+      <p>Smart Clean lists files through Android's MediaStore and public shared folders. It reads file names, sizes, dates and types. Duplicate detection hashes file contents on your device only, and no file, photo or video is ever uploaded. The app cannot and does not read other apps' private data. Nothing is deleted unless you tick it and confirm; for media the app did not create, Android itself shows the final confirmation.</p>
+    </section>
+
+    <section>
+      <h2>Advertising</h2>
+      <p>Phone DNA shows ads through Google AdMob. The Google Mobile Ads SDK may collect your advertising identifier, IP address, device and app information, and ad interaction data in order to serve and measure ads. This is Google's processing, not ours, and is governed by <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>. You can request non-personalised ads at any time from Settings, and you can reset or delete your advertising ID in Android's own settings. We do not send your measurements, files or history to any ad network.</p>
+    </section>
+
+    <section>
+      <h2>Analytics</h2>
+      <p>This version ships with analytics disabled. No usage events are collected or transmitted. If analytics are ever added, this policy will be updated first and only anonymous feature-usage events would be recorded — never file names, file contents or device identifiers.</p>
+    </section>
+
+    <section>
+      <h2>Where your data lives</h2>
+      <p>All measurements are stored in a local database and local preferences inside the app's private storage. You can delete everything at any time with “Delete all history” in Settings, or by uninstalling the app. If you have Android backup enabled, your settings and history may be included in your own device backup, which is controlled by you and Google, not by us.</p>
+    </section>
+
+    <section>
+      <h2>Sharing and challenge links</h2>
+      <p>A Phone DNA card is drawn on your device and saved to the app's temporary folder so you can share it through Android's share sheet. The image is not uploaded to us. A challenge link contains only your own score numbers and the device name shown on the card, encoded in the link itself, so comparison works without any server. Whatever you send, and to whom, is entirely your choice.</p>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <p>Internet and network state are used for speed tests and ads. Notifications are used for battery alerts you enable, an optional live network-speed readout, and for the Precision Battery Test progress. Media read access is used only for Smart Clean. Foreground service permission is used only for a battery measurement or network-speed notification you start yourself. Phone DNA does not request accessibility access, device administrator rights, VPN permission, notification listener access, contacts, location or the camera, and it does not require root.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>Phone DNA is a general-purpose utility and is not directed at children under 13.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about privacy can be sent to <a href="mailto:support@phonedna.app">support@phonedna.app</a>.</p>
+    </section>
+
+    <footer>
+      © Phone DNA · com.phonedna.app
+    </footer>
+  </main>
+</body>
+</html>
